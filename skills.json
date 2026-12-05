@@ -179,42 +179,48 @@
       "name": "Website",
       "kind": "template",
       "call": "submit_app_brief",
-      "does": "A website, landing page, portfolio, redesign, event page or presentation, hosted on its own address and domain."
+      "does": "A website, landing page, portfolio, redesign, event page or presentation, hosted on its own address and domain.",
+      "repo": "https://github.com/apiway-ai/website"
     },
     {
       "id": "crm",
       "name": "CRM",
       "kind": "template",
       "call": "create_code_app (kit \"crm\") → brief_step",
-      "does": "Clients, deals and requests in one app with its database."
+      "does": "Clients, deals and requests in one app with its database.",
+      "repo": "https://github.com/apiway-ai/crm"
     },
     {
       "id": "saas",
       "name": "SaaS",
       "kind": "template",
       "call": "create_code_app (kit \"saas\") → brief_step",
-      "does": "A product with sign-in and payments."
+      "does": "A product with sign-in and payments.",
+      "repo": "https://github.com/apiway-ai/saas-starter"
     },
     {
       "id": "telegram-bot",
       "name": "Telegram bot",
       "kind": "template",
       "call": "create_code_app (kit \"telegram-bot\") → brief_step",
-      "does": "A bot that answers clients and takes orders."
+      "does": "A bot that answers clients and takes orders.",
+      "repo": "https://github.com/apiway-ai/telegram-bot"
     },
     {
       "id": "instagram-bot",
       "name": "Instagram bot",
       "kind": "template",
       "call": "create_code_app (kit \"instagram-bot\") → brief_step",
-      "does": "Replies in Instagram DMs."
+      "does": "Replies in Instagram DMs.",
+      "repo": "https://github.com/apiway-ai/instagram-bot"
     },
     {
       "id": "phone",
       "name": "Phone app",
       "kind": "template",
       "call": "create_code_app (kit \"phone\") → brief_step",
-      "does": "An app for phones."
+      "does": "An app for phones.",
+      "repo": "https://github.com/apiway-ai/phone-app"
     },
     {
       "id": "game",
@@ -228,7 +234,8 @@
       "name": "Integration",
       "kind": "template",
       "call": "create_code_app (kit \"custom-integration\") → brief_step",
-      "does": "Data flowing between services."
+      "does": "Data flowing between services.",
+      "repo": "https://github.com/apiway-ai/integration"
     },
     {
       "id": "blank",
