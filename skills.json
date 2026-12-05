@@ -227,7 +227,8 @@
       "name": "Browser game",
       "kind": "template",
       "call": "create_code_app (kit \"game\") → brief_step",
-      "does": "A game anyone plays by a link."
+      "does": "A game anyone plays by a link.",
+      "repo": "https://github.com/apiway-ai/browser-game"
     },
     {
       "id": "custom-integration",

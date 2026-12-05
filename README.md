@@ -46,7 +46,7 @@ What a skill calls to do the work. Needs the Apiway MCP server.
 | Telegram bot | `create_code_app (kit "telegram-bot") → brief_step` | A bot that answers clients and takes orders. | [apiway-ai/telegram-bot](https://github.com/apiway-ai/telegram-bot) |
 | Instagram bot | `create_code_app (kit "instagram-bot") → brief_step` | Replies in Instagram DMs. | [apiway-ai/instagram-bot](https://github.com/apiway-ai/instagram-bot) |
 | Phone app | `create_code_app (kit "phone") → brief_step` | An app for phones. | [apiway-ai/phone-app](https://github.com/apiway-ai/phone-app) |
-| Browser game | `create_code_app (kit "game") → brief_step` | A game anyone plays by a link. |  |
+| Browser game | `create_code_app (kit "game") → brief_step` | A game anyone plays by a link. | [apiway-ai/browser-game](https://github.com/apiway-ai/browser-game) |
 | Integration | `create_code_app (kit "custom-integration") → brief_step` | Data flowing between services. | [apiway-ai/integration](https://github.com/apiway-ai/integration) |
 | Your own code | `create_code_app (kit "blank") → brief_step` | Ready code hosted with a database; from a shell: npx -y apiway deploy. |  |
 | Apiway Reels | `install_app("Apiway Reels <request>")` | Edits a video on Apiway's server: a vertical reel, or a horizontal 1920×1080 video with "wide"; upload up to 500 MB by a link. |  |
