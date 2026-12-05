@@ -15,7 +15,10 @@
       "path": "skills/apiway-reels-editor/SKILL.md",
       "recipe": "skills/apiway-reels-editor/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-reel",
-      "needs_apiway": false
+      "needs_apiway": false,
+      "apps": [
+        "reels"
+      ]
     },
     {
       "id": "kit-youtube",
@@ -29,7 +32,10 @@
       "path": "skills/apiway-video-editor/SKILL.md",
       "recipe": "skills/apiway-video-editor/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-youtube",
-      "needs_apiway": false
+      "needs_apiway": false,
+      "apps": [
+        "reels"
+      ]
     },
     {
       "id": "kit-site",
@@ -51,7 +57,11 @@
       "path": "skills/apiway-web-designer/SKILL.md",
       "recipe": "skills/apiway-web-designer/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-site",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "website",
+        "product-scroll"
+      ]
     },
     {
       "id": "kit-app",
@@ -68,7 +78,21 @@
       "path": "skills/apiway-developer/SKILL.md",
       "recipe": "skills/apiway-developer/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-app",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "crm",
+        "saas",
+        "telegram-bot",
+        "instagram-bot",
+        "phone",
+        "game",
+        "custom-integration",
+        "blank",
+        "game-assets",
+        "lead_transfer",
+        "comment_dm_automation",
+        "compose_email"
+      ]
     },
     {
       "id": "kit-images",
@@ -84,7 +108,13 @@
       "path": "skills/apiway-designer/SKILL.md",
       "recipe": "skills/apiway-designer/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-images",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "website",
+        "generate_image",
+        "photoshoot_from_image",
+        "make_presentation"
+      ]
     },
     {
       "id": "kit-video",
@@ -99,7 +129,11 @@
       "path": "skills/apiway-videographer/SKILL.md",
       "recipe": "skills/apiway-videographer/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-video",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "generate_video",
+        "generate_reel"
+      ]
     },
     {
       "id": "kit-cleaner",
@@ -115,7 +149,10 @@
       "path": "skills/apiway-it-helper/SKILL.md",
       "recipe": "skills/apiway-it-helper/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-cleaner",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "ai-cleaner"
+      ]
     },
     {
       "id": "kit-photos",
@@ -130,7 +167,173 @@
       "path": "skills/apiway-photo-editor/SKILL.md",
       "recipe": "skills/apiway-photo-editor/RECIPE.md",
       "latest": "https://apiway.ai/kit/r/kit-photos",
-      "needs_apiway": true
+      "needs_apiway": true,
+      "apps": [
+        "photo-picker"
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "id": "website",
+      "name": "Website",
+      "kind": "template",
+      "call": "submit_app_brief",
+      "does": "A website, landing page, portfolio, redesign, event page or presentation, hosted on its own address and domain."
+    },
+    {
+      "id": "crm",
+      "name": "CRM",
+      "kind": "template",
+      "call": "create_code_app (kit \"crm\") → brief_step",
+      "does": "Clients, deals and requests in one app with its database."
+    },
+    {
+      "id": "saas",
+      "name": "SaaS",
+      "kind": "template",
+      "call": "create_code_app (kit \"saas\") → brief_step",
+      "does": "A product with sign-in and payments."
+    },
+    {
+      "id": "telegram-bot",
+      "name": "Telegram bot",
+      "kind": "template",
+      "call": "create_code_app (kit \"telegram-bot\") → brief_step",
+      "does": "A bot that answers clients and takes orders."
+    },
+    {
+      "id": "instagram-bot",
+      "name": "Instagram bot",
+      "kind": "template",
+      "call": "create_code_app (kit \"instagram-bot\") → brief_step",
+      "does": "Replies in Instagram DMs."
+    },
+    {
+      "id": "phone",
+      "name": "Phone app",
+      "kind": "template",
+      "call": "create_code_app (kit \"phone\") → brief_step",
+      "does": "An app for phones."
+    },
+    {
+      "id": "game",
+      "name": "Browser game",
+      "kind": "template",
+      "call": "create_code_app (kit \"game\") → brief_step",
+      "does": "A game anyone plays by a link."
+    },
+    {
+      "id": "custom-integration",
+      "name": "Integration",
+      "kind": "template",
+      "call": "create_code_app (kit \"custom-integration\") → brief_step",
+      "does": "Data flowing between services."
+    },
+    {
+      "id": "blank",
+      "name": "Your own code",
+      "kind": "template",
+      "call": "create_code_app (kit \"blank\") → brief_step",
+      "does": "Ready code hosted with a database; from a shell: npx -y apiway deploy."
+    },
+    {
+      "id": "reels",
+      "name": "Apiway Reels",
+      "kind": "app",
+      "call": "install_app(\"Apiway Reels <request>\")",
+      "does": "Edits a video on Apiway's server: a vertical reel, or a horizontal 1920×1080 video with \"wide\"; upload up to 500 MB by a link."
+    },
+    {
+      "id": "product-scroll",
+      "name": "Apiway Product Scroll",
+      "kind": "app",
+      "call": "install_app(\"Apiway Product Scroll <request>\")",
+      "does": "A scroll animation or scroll video animation website, published or embedded."
+    },
+    {
+      "id": "photo-picker",
+      "name": "Apiway AI Photo Search",
+      "kind": "app",
+      "call": "install_app(\"Apiway AI Photo Search <request>\")",
+      "does": "Finds a person in a photo set, sorts by people, picks the best shots."
+    },
+    {
+      "id": "ai-cleaner",
+      "name": "Apiway AI Cleaner",
+      "kind": "app",
+      "call": "install_app(\"Apiway AI Cleaner\")",
+      "does": "Finds what fills a disk and deletes what the person agrees to; runs on their computer."
+    },
+    {
+      "id": "drive-upload",
+      "name": "Apiway Google Drive upload",
+      "kind": "app",
+      "call": "install_app(\"Apiway Google Drive upload <request>\")",
+      "does": "Puts files into the person's Google Drive."
+    },
+    {
+      "id": "game-assets",
+      "name": "Apiway Game Assets",
+      "kind": "app",
+      "call": "install_app(\"Apiway Game Assets <request>\")",
+      "does": "3D models for a game."
+    },
+    {
+      "id": "generate_image",
+      "name": "Image generation",
+      "kind": "tool",
+      "call": "generate_image",
+      "does": "A picture from a description."
+    },
+    {
+      "id": "photoshoot_from_image",
+      "name": "Photoshoot from one photo",
+      "kind": "tool",
+      "call": "photoshoot_from_image",
+      "does": "New shots of a product or a person from one photo."
+    },
+    {
+      "id": "make_presentation",
+      "name": "Presentations",
+      "kind": "tool",
+      "call": "make_presentation",
+      "does": "A deck with a link."
+    },
+    {
+      "id": "generate_video",
+      "name": "Video generation",
+      "kind": "tool",
+      "call": "generate_video",
+      "does": "A clip from a description or a photo (Kling, Seedance, Veo)."
+    },
+    {
+      "id": "generate_reel",
+      "name": "Reel from photos",
+      "kind": "tool",
+      "call": "generate_reel",
+      "does": "A reel with music from several photos."
+    },
+    {
+      "id": "lead_transfer",
+      "name": "Lead Transfer",
+      "kind": "tool",
+      "call": "lead_transfer",
+      "does": "Leads from Meta, TikTok or a webhook to Google Sheets, Telegram, WhatsApp or SMS."
+    },
+    {
+      "id": "comment_dm_automation",
+      "name": "Comment → DM",
+      "kind": "tool",
+      "call": "comment_dm_automation",
+      "does": "A word in the comments sends a DM."
+    },
+    {
+      "id": "compose_email",
+      "name": "Email campaigns",
+      "kind": "tool",
+      "call": "compose_email",
+      "does": "A campaign in the person's brand, sent to their list."
     }
   ]
 }
