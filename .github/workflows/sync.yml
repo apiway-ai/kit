@@ -1,0 +1,28 @@
+name: Sync from Apiway
+on:
+  schedule: [{ cron: "17 * * * *" }]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull the kit from apiway.ai
+        run: |
+          curl -fsSL https://apiway.ai/kit/repo.json -o /tmp/repo.json
+          node -e '
+            const fs = require("fs"), path = require("path");
+            const { files } = JSON.parse(fs.readFileSync("/tmp/repo.json", "utf8"));
+            const keep = new Set(Object.keys(files));
+            const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.name === ".git" ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+            for (const f of walk(".")) { const rel = path.relative(".", f); if (!keep.has(rel)) fs.rmSync(f); }
+            for (const [rel, text] of Object.entries(files)) { fs.mkdirSync(path.dirname(rel), { recursive: true }); fs.writeFileSync(rel, text); }
+          '
+      - name: Commit what changed
+        run: |
+          git config user.name "Apiway"
+          git config user.email "info@apiway.ai"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Sync from apiway.ai/kit" && git push)

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clean my computer"
+  short_description: "Find what eats your disk and free gigabytes in a minute."
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  default_prompt: "Use $apiway-it-helper: find what eats your disk."

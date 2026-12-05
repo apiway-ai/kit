@@ -1,0 +1,136 @@
+{
+  "name": "apiway-kit",
+  "description": "Agent skills for Claude Code, Codex, ChatGPT and Cursor: build and host websites, apps, CRMs and bots, edit reels and YouTube videos, generate images and video.",
+  "mcp": "https://apiway.ai/api/mcp",
+  "skills": [
+    {
+      "id": "kit-reel",
+      "name": "apiway-reels-editor",
+      "title": "Edit a reel",
+      "description": "Edit a vertical reel (Instagram Reels, TikTok, Shorts) from a phone recording: best take, cut pauses and filler words, captions, 9:16. Use for «edit my reel», «смонтируй рилс».",
+      "triggers": [
+        "edit my reel",
+        "смонтируй рилс"
+      ],
+      "path": "skills/apiway-reels-editor/SKILL.md",
+      "recipe": "skills/apiway-reels-editor/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-reel",
+      "needs_apiway": false
+    },
+    {
+      "id": "kit-youtube",
+      "name": "apiway-video-editor",
+      "title": "Edit a YouTube video",
+      "description": "Edit a YouTube / talking-head / screen-recording video into one finished 1080p cut: cut pauses and filler words, join takes, titles, blur private data. Use for «edit my video», «смонтируй видео для YouTube».",
+      "triggers": [
+        "edit my video",
+        "смонтируй видео для YouTube"
+      ],
+      "path": "skills/apiway-video-editor/SKILL.md",
+      "recipe": "skills/apiway-video-editor/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-youtube",
+      "needs_apiway": false
+    },
+    {
+      "id": "kit-site",
+      "name": "apiway-web-designer",
+      "title": "Make a website",
+      "description": "Make a website or a page and put it online on its own address and domain: a business site, a landing page, a scroll animation website or a scroll video animation website (scroll-triggered animation, a video animation website, an animated website, a scroll video website, parallax, scrollytelling, a 3D product website, a product page like Apple's), a redesign of an old site, a portfolio, online booking. Use for «make a website», «landing page», «scroll animation website», «scroll video animation website», «video animation website», «сделай сайт», «лендинг», «сайт со скролл-анимацией», «сайт с видео-анимацией», «анимированный сайт».",
+      "triggers": [
+        "make a website",
+        "landing page",
+        "scroll animation website",
+        "scroll video animation website",
+        "video animation website",
+        "сделай сайт",
+        "лендинг",
+        "сайт со скролл-анимацией",
+        "сайт с видео-анимацией",
+        "анимированный сайт"
+      ],
+      "path": "skills/apiway-web-designer/SKILL.md",
+      "recipe": "skills/apiway-web-designer/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-site",
+      "needs_apiway": true
+    },
+    {
+      "id": "kit-app",
+      "name": "apiway-developer",
+      "title": "Make an app",
+      "description": "Make an app and put it online with a database: a CRM, a Telegram or Instagram bot, leads from ads, a SaaS, a phone app, a browser game, an integration — or deploy code that is ready. Use for «make a CRM», «Telegram bot», «deploy my app», «сделай бота», «выложи приложение».",
+      "triggers": [
+        "make a CRM",
+        "Telegram bot",
+        "deploy my app",
+        "сделай бота",
+        "выложи приложение"
+      ],
+      "path": "skills/apiway-developer/SKILL.md",
+      "recipe": "skills/apiway-developer/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-app",
+      "needs_apiway": true
+    },
+    {
+      "id": "kit-images",
+      "name": "apiway-designer",
+      "title": "Make images",
+      "description": "Make images with AI: a picture from a description, a product photoshoot from one photo, a banner, a cover, a logo, a carousel, a presentation. Use for «generate an image», «product photo», «сделай картинку», «фото товара».",
+      "triggers": [
+        "generate an image",
+        "product photo",
+        "сделай картинку",
+        "фото товара"
+      ],
+      "path": "skills/apiway-designer/SKILL.md",
+      "recipe": "skills/apiway-designer/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-images",
+      "needs_apiway": true
+    },
+    {
+      "id": "kit-video",
+      "name": "apiway-videographer",
+      "title": "Make a video",
+      "description": "Make a video with AI: an ad for a product, a clip from a description or a photo, a reel from photos — Kling, Seedance, Veo. Use for «make a video ad», «сделай видео», «видео из фото».",
+      "triggers": [
+        "make a video ad",
+        "сделай видео",
+        "видео из фото"
+      ],
+      "path": "skills/apiway-videographer/SKILL.md",
+      "recipe": "skills/apiway-videographer/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-video",
+      "needs_apiway": true
+    },
+    {
+      "id": "kit-cleaner",
+      "name": "apiway-it-helper",
+      "title": "Clean my computer",
+      "description": "Free disk space on a Mac or PC: find big, old and duplicate files, caches, old downloads, and delete what the person agrees to. Use for «clean my Mac», «no space left», «почисти Mac», «нет места на диске».",
+      "triggers": [
+        "clean my Mac",
+        "no space left",
+        "почисти Mac",
+        "нет места на диске"
+      ],
+      "path": "skills/apiway-it-helper/SKILL.md",
+      "recipe": "skills/apiway-it-helper/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-cleaner",
+      "needs_apiway": true
+    },
+    {
+      "id": "kit-photos",
+      "name": "apiway-photo-editor",
+      "title": "Sort my photos",
+      "description": "Sort a big photo set: find me (or a person) in the photos, group them by people, pick the best shots, from Google Photos or a folder. Use for «find me in the photos», «разбери фото», «найди меня на фотографиях».",
+      "triggers": [
+        "find me in the photos",
+        "разбери фото",
+        "найди меня на фотографиях"
+      ],
+      "path": "skills/apiway-photo-editor/SKILL.md",
+      "recipe": "skills/apiway-photo-editor/RECIPE.md",
+      "latest": "https://apiway.ai/kit/r/kit-photos",
+      "needs_apiway": true
+    }
+  ]
+}

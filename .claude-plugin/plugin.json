@@ -1,0 +1,38 @@
+{
+  "name": "apiway-kit",
+  "version": "1.0.0",
+  "description": "Agent skills for Claude Code, Codex, ChatGPT and Cursor: build and host websites, apps, CRMs and bots, edit reels and YouTube videos, generate images and video.",
+  "author": {
+    "name": "Apiway",
+    "email": "info@apiway.ai",
+    "url": "https://apiway.ai"
+  },
+  "homepage": "https://apiway.ai/kit",
+  "repository": "https://github.com/apiway-ai/kit",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://apiway.ai/legal/privacy-policy",
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "claude-code",
+    "codex",
+    "chatgpt",
+    "cursor",
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "website-builder",
+    "app-hosting",
+    "reels-editing",
+    "video-editing",
+    "ai-image-generation",
+    "ai-video",
+    "apiway"
+  ],
+  "mcpServers": {
+    "apiway": {
+      "type": "http",
+      "url": "https://apiway.ai/api/mcp"
+    }
+  }
+}

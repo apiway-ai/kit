@@ -1,0 +1,6 @@
+interface:
+  display_name: "Make a website"
+  short_description: "A website or landing page on its own address, with your domain."
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  default_prompt: "Use $apiway-web-designer: make a website for your business."

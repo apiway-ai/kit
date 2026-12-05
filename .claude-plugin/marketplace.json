@@ -1,0 +1,15 @@
+{
+  "name": "apiway-kit",
+  "owner": {
+    "name": "Apiway",
+    "url": "https://apiway.ai"
+  },
+  "description": "Agent skills for Claude Code, Codex, ChatGPT and Cursor: build and host websites, apps, CRMs and bots, edit reels and YouTube videos, generate images and video.",
+  "plugins": [
+    {
+      "name": "apiway-kit",
+      "source": "./",
+      "description": "Agent skills for Claude Code, Codex, ChatGPT and Cursor: build and host websites, apps, CRMs and bots, edit reels and YouTube videos, generate images and video."
+    }
+  ]
+}

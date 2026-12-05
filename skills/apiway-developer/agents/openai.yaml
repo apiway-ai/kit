@@ -1,0 +1,6 @@
+interface:
+  display_name: "Make an app"
+  short_description: "A CRM, a Telegram bot, a SaaS, a phone app or a game — live, with a database."
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  default_prompt: "Use $apiway-developer: build a crm for your clients."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sort my photos"
+  short_description: "Find yourself in a thousand photos, group them by people, keep the best."
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  default_prompt: "Use $apiway-photo-editor: find me in my photos."

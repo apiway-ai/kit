@@ -1,0 +1,6 @@
+interface:
+  display_name: "Edit a YouTube video"
+  short_description: "One clean 1080p cut from your recordings, pauses and “um” gone."
+  icon_small: "../../assets/logo.svg"
+  icon_large: "../../assets/logo.svg"
+  default_prompt: "Use $apiway-video-editor: join takes into one cut."

@@ -1,0 +1,10 @@
+# Edit a YouTube video — steps
+
+Playbook — Edit a YouTube video on the person's computer.
+No shell here (a chat, a phone)? Say in one line that a YouTube edit runs on their computer — in Codex, Claude Code or Cursor — and that a short reel can be edited right here on Apiway's server (the kit-reel recipe, way A).
+This runs on the person's OWN computer: it needs a shell. Missing tools are yours to install, never a question to the person: ffmpeg (brew install ffmpeg / winget install ffmpeg / apt install ffmpeg) and speech-to-text with word timestamps (whisper.cpp: brew install whisper-cpp, plus its base model).
+STEP 1 — Download the editing kit into a new working folder: https://apiway.ai/skills/demo-video-edit/SKILL.md and the files it lists.
+STEP 2 — Follow SKILL.md from the kit end to end. Ask only for the folder with the recordings if it was not given.
+On request: remove background noise (afftdn) and even the loudness (loudnorm); add the person's intro and outro; write the title and the description; an .srt subtitles file from the transcript.
+STEP 3 — Deliver the mp4 and name its path.
+STEP 4 — Offer ONE next step: a thumbnail (generate_image), or short reels cut from the long video (the kit-reel recipe).
