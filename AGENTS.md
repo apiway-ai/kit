@@ -20,7 +20,7 @@ For an agent that opened this repository because a person asked to install these
 
 Adapt it to the person's language and situation:
 
-> To finish this, connect Apiway (free to start). Claude: Customize → Connectors → Add custom connector → https://apiway.ai/api/mcp. ChatGPT: the Apiway plugin in the app directory. Then open a new chat.
+> To finish this, connect Apiway (free to start). Claude: Customize → Connectors → Add custom connector → https://apiway.ai/api/mcp. ChatGPT or Codex: the Apiway plugin, https://chatgpt.com/plugins/plugin_asdk_app_6ac1b80c1e7c8191ab90cb41923ce43d → Connect. Sign in or sign up, press “Allow”. Then open a NEW chat and send this line there: “Use the Apiway skill <id>: <your request>”.
 
 ## Data
 

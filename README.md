@@ -11,6 +11,8 @@ Claude Code:
 /plugin install apiway-kit
 ```
 
+Then type /mcp, choose apiway → Authenticate, sign in or sign up (free) and press “Allow”. A new session sees the tools.
+
 Any agent with a shell: copy `skills/*` into its skills folder (`~/.claude/skills/`, `~/.codex/skills/`, `~/.cursor/skills/`) and add the MCP server:
 
 ```
@@ -20,6 +22,8 @@ claude mcp add --transport http apiway https://apiway.ai/api/mcp
 ChatGPT or Claude in the browser: ask the agent to read https://apiway.ai/kit/install and follow it.
 
 Steps for an agent: [AGENTS.md](AGENTS.md). Machine-readable list: [skills.json](skills.json).
+
+An Apiway account (free to start, needed for the steps marked "Apiway MCP"): https://apiway.ai/go/kit/readme?to=/login
 
 ## Skills
 
@@ -50,7 +54,7 @@ What a skill calls to do the work. Needs the Apiway MCP server.
 | Integration | `create_code_app (kit "custom-integration") → brief_step` | Data flowing between services. | [apiway-ai/integration](https://github.com/apiway-ai/integration) |
 | Your own code | `create_code_app (kit "blank") → brief_step` | Ready code hosted with a database; from a shell: npx -y apiway deploy. |  |
 | Apiway Reels | `install_app("Apiway Reels <request>")` | Edits a video on Apiway's server: a vertical reel, or a horizontal 1920×1080 video with "wide"; upload up to 500 MB by a link. |  |
-| Apiway Product Scroll | `install_app("Apiway Product Scroll <request>")` | A scroll animation or scroll video animation website, published or embedded. |  |
+| Apiway Product Scroll | `install_app("Apiway Product Scroll <request>")` | A scroll animation or scroll video animation website, published or embedded: Apiway makes the video from photos and plays it smoothly on scroll. |  |
 | Apiway AI Photo Search | `install_app("Apiway AI Photo Search <request>")` | Finds a person in a photo set, sorts by people, picks the best shots. |  |
 | Apiway AI Cleaner | `install_app("Apiway AI Cleaner")` | Finds what fills a disk and deletes what the person agrees to; runs on their computer. |  |
 | Apiway Google Drive upload | `install_app("Apiway Google Drive upload <request>")` | Puts files into the person's Google Drive. |  |

@@ -1,6 +1,6 @@
 ---
 name: apiway-it-helper
-description: "Free disk space on a Mac or PC: find big, old and duplicate files, caches, old downloads, and delete what the person agrees to. Use for «clean my Mac», «no space left», «почисти Mac», «нет места на диске»."
+description: "Free disk space on a Mac or PC: «storage almost full», huge System Data, find big, old and duplicate files, caches, old downloads, leftovers of deleted apps, developer junk, and delete what the person agrees to. Use for «clean my Mac», «no space left», «почисти Mac», «нет места на диске», «liberar espacio», «limpar o PC», «nettoyer mon Mac», «Speicher freigeben», «liberare spazio», «yer aç», «تنظيف الماك», «清理磁盘», «容量がいっぱい», «저장공간 정리», «bersihkan laptop»."
 ---
 
 # Clean my computer

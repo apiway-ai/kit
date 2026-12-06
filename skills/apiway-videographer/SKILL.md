@@ -1,6 +1,6 @@
 ---
 name: apiway-videographer
-description: "Make a video with AI: an ad for a product, a clip from a description or a photo, a reel from photos — Kling, Seedance, Veo. Use for «make a video ad», «сделай видео», «видео из фото»."
+description: "Make a video with AI: a product ad, a UGC-style ad, a clip from a description (text to video) or a photo (image to video), an animated photo, a product turning 360°, B-roll, a reel from photos — Kling, Seedance, Veo. A video for a web page that plays as you scroll goes to a scroll scene. Use for «make a video ad», «animate this photo», «сделай видео», «видео из фото», «рекламный ролик», «video publicitario», «vídeo do produto», «vidéo publicitaire», «Werbevideo», «video pubblicitario», «reklam videosu», «فيديو إعلان», «生成视频», «動画を作って», «영상 만들어줘», «video iklan»."
 ---
 
 # Make a video

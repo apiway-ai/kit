@@ -10,7 +10,7 @@ C) IN YOUR OWN FILE SANDBOX — the person attached the video to the chat and yo
 B) ON THE PERSON'S COMPUTER — when you have a shell and the person does not ask for the server.
 This runs on the person's OWN computer: it needs a shell. Missing tools are yours to install, never a question to the person: ffmpeg (brew install ffmpeg / winget install ffmpeg / apt install ffmpeg) and speech-to-text with word timestamps (whisper.cpp: brew install whisper-cpp, plus its base model).
 B1 — Ask only for the recording (a file path or a folder) if it was not given.
-B2 — Cleaning the speech: download https://apiway.ai/skills/video-edit/CUT.md and tools/pieces.py, tools/nsp.py and follow §3; look: STYLE.md.
+B2 — Cleaning the speech: download https://apiway.ai/skills/video-edit/CUT.md and tools/pieces.py, tools/nsp.py, tools/sounds.py and follow §3; what is on the screen and when: SCENES.md; look: STYLE.md.
 B4 — Crop to 1080×1920 keeping the face centred; burn short captions (2–4 words, large, high contrast) from the transcript.
 On request: translate the captions; put a background track the person gives under the voice (about −18 dB); a hook title on the first second; remove background noise and even out the loudness (ffmpeg afftdn + loudnorm); punch-in zooms on the key points; exports sized for Reels, TikTok and Shorts.
 B5 — Export H.264 mp4 and name the file path.
